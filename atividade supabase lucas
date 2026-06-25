@@ -1,0 +1,11 @@
+create table copa_do_mundo (
+  id serial primary key not null,
+  selecao text,
+  valor_de_mercado int,
+  ranking_fifa int,
+  artilheiro text,
+  grupo_da_copa varchar(1)
+);
+--Chave Primária: Indentificador único de uma tabela. Essa informação não pode se repetir em nenhum momento--
+--Chave Estrangeira: A chave primária que é referenciada em outra tabela--
+--Vachar: É um limitador da quantidade de caracteres
